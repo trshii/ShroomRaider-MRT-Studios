@@ -1,0 +1,32 @@
+NO CLEAR
+30 30
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+R...........................+R
+RTTTTTTTTTTTTTTTTTTTTTTTTTTTTR
+RTTTTTTTTTTTTTTTTTTTTTTTTTTTTR
+R............................R
+R~~~~~~~~~~~~~~~~~~~~~~~~~~~~R
+RTTTTTTTTTTTTTTTTTTTTTTTTTTTTR
+RTTTTTTTTTTTTTTTTTTTTTTTTTTTTR
+R.............RR.T...Tx+TT...R
+R.TTTTT.......RR.T.T...T.x.T.R
+R.TTTTT..~~~~.RR.T..T.T..TTT.R
+R........~x+~....TT..T..T....R
+R....RRR.~~~~.RR.T..T..T..TTTR
+R....RRR....R.RR.T.T..T..T...R
+R....RRR.RR......T...T..T..TRR
+R........RR.RR.R.TTTTT.T..T+~R
+R~TTTTRR..T.RR.R.........T.TTR
+R.....RR..T...............R.+R
+RTTTRTTTTTTTTTTTTTTTTTTTTT.TTR
+R.........TTTTTTTTTT.+TT.....R
+R.........TTTTTTTTTTTTTT.~~~.R
+R.TTTTTTTTTTTTTTT..TTTTT.~~~.R
+R...........T......T+xTT.....R
+RTT..TTTTTT.T.TTTT.TTTTTTTTTTR
+R.......RRT.T.T+.T........~~~R
+R~~~~T...RT.T.TTTTTTT.R.R.~~~R
+x*~~+R...RT.........T~~~~~~~~R
+R~~~~~.RRRTTTTTRTTT.T.....~~+R
+R...._RRRRTx.~......T...R.~~xR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRR

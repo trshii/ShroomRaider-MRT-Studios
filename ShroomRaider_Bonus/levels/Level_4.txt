@@ -1,0 +1,16 @@
+15 15
+TTTTT~~TT~~TTTT
+T+...TTx.TT...T
+T.....TT.TT*T.T
+T..~.TT..~R+T.T
+T....TT.TTTT..T
+~TTTTTT..TTTTT~
+~TTTTTTT.T...T~
+T..T...L...T..T
+~T....T.TTTTTT~
+~TTTTTT..TTTTT~
+T..TTTT.TT....T
+T.T+R~..TT..~.T
+T.T*TT.TT.....T
+T...TT.xTT...+T
+TTTT~~TT~~TTTTT

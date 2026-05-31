@@ -1,0 +1,11 @@
+11 10
+TTTTTTTTTTT
+T...T+T...T
+T.+.T~T.+.T
+T.R.T~T.R.T
+TTTdT.TDTTT
+T.........T
+T....S....T
+T.........T
+T....L....T
+TTTTTTTTTTT
